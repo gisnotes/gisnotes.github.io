@@ -7219,9 +7219,9 @@
             
             <tag> layer </tag>
             
-            <tag> point </tag>
-            
             <tag> feature </tag>
+            
+            <tag> point </tag>
             
         </tags>
       
@@ -11030,9 +11030,9 @@
             
             <tag> webgl </tag>
             
-            <tag> point </tag>
-            
             <tag> sprite </tag>
+            
+            <tag> point </tag>
             
             <tag> ufo </tag>
             
@@ -11560,11 +11560,11 @@
             
             <tag> full-screen </tag>
             
+            <tag> xyz </tag>
+            
             <tag> drag </tag>
             
             <tag> zoom </tag>
-            
-            <tag> xyz </tag>
             
         </tags>
       
@@ -11748,9 +11748,9 @@
             
             <tag> filter </tag>
             
-            <tag> feature </tag>
-            
             <tag> sprite </tag>
+            
+            <tag> feature </tag>
             
         </tags>
       
@@ -12289,11 +12289,11 @@
             
             <tag> kml </tag>
             
+            <tag> GPX数据 </tag>
+            
             <tag> geojson </tag>
             
             <tag> topojson </tag>
-            
-            <tag> GPX数据 </tag>
             
             <tag> igc </tag>
             
@@ -12326,11 +12326,11 @@
             
             <tag> kml </tag>
             
+            <tag> GPX数据 </tag>
+            
             <tag> geojson </tag>
             
             <tag> topojson </tag>
-            
-            <tag> GPX数据 </tag>
             
             <tag> igc </tag>
             
