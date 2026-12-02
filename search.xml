@@ -7219,9 +7219,9 @@
             
             <tag> layer </tag>
             
-            <tag> feature </tag>
-            
             <tag> point </tag>
+            
+            <tag> feature </tag>
             
         </tags>
       
@@ -11030,9 +11030,9 @@
             
             <tag> webgl </tag>
             
-            <tag> sprite </tag>
-            
             <tag> point </tag>
+            
+            <tag> sprite </tag>
             
             <tag> ufo </tag>
             
@@ -11560,11 +11560,11 @@
             
             <tag> full-screen </tag>
             
-            <tag> xyz </tag>
-            
             <tag> drag </tag>
             
             <tag> zoom </tag>
+            
+            <tag> xyz </tag>
             
         </tags>
       
@@ -11748,9 +11748,9 @@
             
             <tag> filter </tag>
             
-            <tag> sprite </tag>
-            
             <tag> feature </tag>
+            
+            <tag> sprite </tag>
             
         </tags>
       
